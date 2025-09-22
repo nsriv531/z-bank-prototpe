@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../../lib/supabaseClient";
 
-// Type for chequing/savings accounts
+// Type for chequing/savings accounts test
 type Account = {
   accountnumber: number;
   balance: number;

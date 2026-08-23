@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local config (SDK path + Supabase keys — never commit)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Misc
+captures/
+.externalNativeBuild/
+.cxx/
